@@ -27,6 +27,8 @@ class PageContentSeeder extends Seeder
             ['sito', 'footer_image', 'image', 'Footer · immagine di sfondo'],
             ['sito', 'transparency_title', 'text', 'Footer · finestra «Trasparenza sui Contributi Pubblici» · titolo'],
             ['sito', 'transparency_text',  'html', 'Footer · finestra «Trasparenza sui Contributi Pubblici» · testo (i documenti per anno si caricano in Trasparenza contributi)'],
+            ['sito', 'cookie_text',  'html', 'Banner cookie · testo breve (sopra il link «Leggi l\'informativa privacy»)'],
+            ['sito', 'privacy_text', 'html', 'Informativa privacy · testo completo (banner cookie, moduli newsletter e contatto, pagina /privacy)'],
 
             // ─── Home ───────────────────────────────────────────────────
             ['home', 'hero_1', 'image', 'Copertina · immagine 1 di 4 (si alternano ogni 4 secondi)'],

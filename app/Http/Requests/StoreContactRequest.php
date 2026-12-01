@@ -26,6 +26,14 @@ class StoreContactRequest extends FormRequest
             'surname'  => ['required', 'string', 'max:255'],
             'mail'     => ['required', 'email', 'max:255'],
             'message'  => ['required', 'string', 'max:5000'],
+            'privacy'  => ['accepted'],
+        ];
+    }
+
+    public function messages(): array
+    {
+        return [
+            'privacy.accepted' => "Per inviare il messaggio devi dichiarare di aver letto l'informativa privacy.",
         ];
     }
 }
