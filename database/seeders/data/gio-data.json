@@ -1516,18 +1516,7 @@
             "body": "Il censimento annuale dell'avifauna nidificante nella regione insubrica si è concluso con risultati significativi. Nel corso della stagione i nostri volontari hanno monitorato decine di siti, registrando la presenza di specie di particolare interesse conservazionistico. I dati raccolti confermano alcune tendenze positive per le popolazioni acquatiche, a fronte di una lieve flessione per le specie legate agli ambienti agricoli. Il rapporto completo è disponibile su richiesta presso la nostra sede.",
             "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-20",
-            "attachments": [
-                {
-                    "type": "pdf",
-                    "label": "Rapporto completo del censimento",
-                    "url": "/documenti/censimento-avifauna-2025.pdf"
-                },
-                {
-                    "type": "excel",
-                    "label": "Dati grezzi per sito",
-                    "url": "/documenti/censimento-avifauna-2025-dati.xlsx"
-                }
-            ]
+            "attachments": []
         },
         {
             "id": 2,
@@ -1539,11 +1528,6 @@
             "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-15",
             "attachments": [
-                {
-                    "type": "word",
-                    "label": "Modulo di iscrizione",
-                    "url": "/documenti/modulo-iscrizione-corso.docx"
-                },
                 {
                     "type": "external",
                     "label": "Vai alla pagina di iscrizione",
@@ -1560,13 +1544,7 @@
             "body": "È uscito il nuovo numero della rivista del Gruppo Insubrico di Ornitologia, dedicato in gran parte alle migrazioni autunnali. All'interno trovi articoli sui principali flussi migratori osservati nella nostra area, approfondimenti sulle tecniche di inanellamento e i consueti resoconti delle attività sociali. La rivista è distribuita ai soci ed è consultabile presso la sede.",
             "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-10",
-            "attachments": [
-                {
-                    "type": "pdf",
-                    "label": "Rivista GIO - Autunno 2025",
-                    "url": "/documenti/rivista-gio-autunno-2025.pdf"
-                }
-            ]
+            "attachments": []
         },
         {
             "id": 4,
@@ -1577,13 +1555,7 @@
             "body": "Domenica 2 febbraio ti aspettiamo per un'escursione guidata lungo il Parco del Ticino, alla scoperta degli uccelli acquatici svernanti. Accompagnati dalle nostre guide, percorreremo i sentieri che costeggiano le zone umide più ricche di avifauna, con soste dedicate all'osservazione di anatidi, aironi e limicoli. L'uscita è adatta anche alle famiglie. Si raccomanda abbigliamento caldo e, se disponibile, un binocolo personale.",
             "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-05",
-            "attachments": [
-                {
-                    "type": "powerpoint",
-                    "label": "Presentazione delle specie svernanti",
-                    "url": "/documenti/specie-svernanti-ticino.pptx"
-                }
-            ]
+            "attachments": []
         },
         {
             "id": 5,
@@ -1616,18 +1588,7 @@
             "body": "Si è conclusa la campagna di inanellamento autunnale condotta presso la nostra stazione ornitologica. Nel corso delle settimane di attività sono stati inanellati numerosi individui appartenenti a diverse specie, fornendo dati preziosi su fenologia e consistenza dei flussi migratori. Ringraziamo tutti i volontari che hanno reso possibile il lavoro.",
             "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-02",
-            "attachments": [
-                {
-                    "type": "excel",
-                    "label": "Tabella degli inanellamenti",
-                    "url": "/documenti/inanellamento-autunno-2024.xlsx"
-                },
-                {
-                    "type": "pdf",
-                    "label": "Relazione di sintesi",
-                    "url": "/documenti/inanellamento-autunno-2024.pdf"
-                }
-            ]
+            "attachments": []
         },
         {
             "id": 8,
@@ -1638,18 +1599,7 @@
             "body": "Torna il convegno annuale del Gruppo Insubrico di Ornitologia, giornata di studio con relatori nazionali e internazionali e sessioni dedicate alle ultime ricerche sul campo. Un momento di incontro e confronto per soci, ricercatori e appassionati. Il programma dettagliato e le modalità di partecipazione sono disponibili negli allegati.",
             "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-01",
-            "attachments": [
-                {
-                    "type": "pdf",
-                    "label": "Programma del convegno",
-                    "url": "/documenti/convegno-2026-programma.pdf"
-                },
-                {
-                    "type": "word",
-                    "label": "Scheda di adesione",
-                    "url": "/documenti/convegno-2026-adesione.docx"
-                }
-            ]
+            "attachments": []
         }
     ]
 }
