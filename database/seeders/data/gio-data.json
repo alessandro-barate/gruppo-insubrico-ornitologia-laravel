@@ -957,33 +957,7 @@
                 "title": "Atlante Uccelli Nidificanti in Provincia di Varese 2024-2026",
                 "image_path": "/images/progetti/atlanti/2024-2026/atlante-2024-2026.webp",
                 "intro": "<p>In ordine cronologico l'ultimo a cui il G.I.O. sta lavorando è il nuovo Atlante dell'Avifauna Nidificante, denominato <strong>Atlante degli Uccelli Nidificanti in Provincia di Varese</strong>, che farà il punto della situazione 20 anni dopo l'inizio della precedente indagine, <strong>l'Atlante Ornitologico Georeferenziato della Provincia di Varese. Uccelli Nidificanti 2003-2005 (Gagliardi et al., 2007)</strong>, iniziata nel 2003.<br><br>Risulta evidente la necessità di disporre di nuove e più dettagliate informazioni sulla <strong>distribuzione, consistenza e status delle specie</strong>, per meglio definire la caratterizzazione faunistica del territorio con dati realmente aggiornati, che possano tenere conto dei rapidi mutamenti sull'uso del suolo e climatici che impattano in primo luogo sulla biodiversità.Il progetto si appoggerà alla piattaforma <strong><a href='https://www.ornitho.it/' class='specific-link' target='_blank'>www.ornitho.it</a></strong>, anche attraverso l'<strong>applicazione NaturaList</strong>, permettendo di facilitare la raccolta e la gestione dei dati.</p><picture><source media='(max-width: 768px)' srcset='/images/progetti/atlanti/2024-2026/martin-pescatore-mobile.webp'><img src='/images/progetti/atlanti/2024-2026/martin-pescatore.webp' alt='Martin pescatore'></picture><p>Obiettivo finale del progetto è quello di rendere disponibili i <strong>dati raccolti</strong>, in forma cartacea e su supporto elettronico, per un <strong>utilizzo sia in termini scientifici sia gestionali</strong> da parte degli enti a vario titolo coinvolti nella <strong>conservazione e gestione</strong> della fauna e dell'ambiente. Il progetto avrà indicativamente durata triennale, <strong>dal 2024 al 2026</strong>, con un eventuale quarto anno di rilevamento dedicato a un gruppo di specie che rivestono particolare importanza (conservazionistica o distributiva) a livello provinciale, oppure che sono di difficile contattabilità con i metodi di rilevamento standard diurni o, ancora, perché coloniali. Il periodo delle indagini di campo sarà centrato principalmente sulla <strong>stagione riproduttiva</strong> primaverile/estiva, spaziando per alcune specie al di fuori di questo periodo.</p><picture><source media='(max-width: 768px)' srcset='/images/progetti/atlanti/2024-2026/griglia-cartografica-mobile.webp'><img src='/images/progetti/atlanti/2024-2026/griglia-cartografica.webp' alt='Griglia cartografica'></picture><p><strong>La distribuzione delle specie</strong> sarà restituita su una griglia cartografica di 5x5 km (le Particelle, Figura 1), con griglia chilometrica UTM coincidente con la Carta Tecnica Regionale 1:10.000 della Regione Lombardia. Altre elaborazioni, per le <strong>preferenze ambientali</strong> delle specie, saranno ricavate dalle caratteristiche topografiche e dagli habitat dei relativi chilometri quadrati indagati (“celle UTM”), compatibilmente con i risultati raccolti. Per motivi pratici e di continuità, che dal 2009 ci permettono di caricare e analizzare i dati delle osservazioni personali e delle ricerche ornitologiche con grande efficienza, per partecipare a questo progetto i rilevatori dovranno essere <strong>iscritti alla piattaforma <a href='https://www.ornitho.it/' class='specific-link' target='_blank'>www.ornitho.it</a></strong>.<br><br>Punto importante di un progetto Atlante è quello di esaminare <strong>tutti gli ambienti</strong> presenti in provincia, dai boschi alle aree urbanizzate, dai coltivi alle zone umide, soprattutto al di fuori delle aree comunemente esplorate.</p><picture><source media='(max-width: 768px)' srcset='/images/progetti/atlanti/2024-2026/svasso-maggiore-mobile.webp'><img src='/images/progetti/atlanti/2024-2026/svasso-maggiore.webp' alt='Svasso maggiore'></picture>",
-                "blocks": [
-                    {
-                        "text": "<p>Documentazione e materiali del progetto</p>",
-                        "links": [
-                            {
-                                "kind": "pdf",
-                                "label": "Presentazione dell'Atlante",
-                                "url": "/documents/progetti/atlante/descrizione-atlante-uccelli-nidificanti-varese-2024-2026.pdf"
-                            },
-                            {
-                                "kind": "pdf",
-                                "label": "Rapporto Atlante 2024",
-                                "url": "/documents/progetti/atlante/2024/rapporto-atlante-2024.pdf"
-                            },
-                            {
-                                "kind": "pdf",
-                                "label": "Rapporto Atlante 2024-2025",
-                                "url": "/documents/progetti/atlante/2024-2025/atlante-varese-2024-2025.pdf"
-                            },
-                            {
-                                "kind": "pdf",
-                                "label": "Rapporto Atlante 2025",
-                                "url": "/documents/progetti/atlante/2025/atlante-varese-2025.pdf"
-                            }
-                        ]
-                    }
-                ]
+                "blocks": []
             },
             {
                 "id": 32,
@@ -1540,7 +1514,7 @@
             "title": "Censimento Avifauna 2025. I risultati del progetto.",
             "excerpt": "Scopri i risultati del censimento annuale delle specie nidificanti nella regione insubrica.",
             "body": "Il censimento annuale dell'avifauna nidificante nella regione insubrica si è concluso con risultati significativi. Nel corso della stagione i nostri volontari hanno monitorato decine di siti, registrando la presenza di specie di particolare interesse conservazionistico. I dati raccolti confermano alcune tendenze positive per le popolazioni acquatiche, a fronte di una lieve flessione per le specie legate agli ambienti agricoli. Il rapporto completo è disponibile su richiesta presso la nostra sede.",
-            "image": "/images/carousel/bird-1.webp",
+            "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-20",
             "attachments": [
                 {
@@ -1562,7 +1536,7 @@
             "title": "Corso di Birdwatching. Aperte le iscrizioni.",
             "excerpt": "Aperte le iscrizioni al corso base di birdwatching per principianti. Posti limitati!",
             "body": "Sono aperte le iscrizioni al corso base di birdwatching pensato per chi si avvicina per la prima volta all'osservazione degli uccelli. Il corso si articola in incontri teorici serali e uscite sul campo nei fine settimana, durante le quali imparerai a riconoscere le specie più comuni, a usare correttamente binocolo e cannocchiale e a comportarti nel rispetto della fauna. I posti sono limitati: ti consigliamo di iscriverti quanto prima.",
-            "image": "/images/carousel/bird-2.jpg",
+            "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-15",
             "attachments": [
                 {
@@ -1584,7 +1558,7 @@
             "title": "La rivista del GIO. Nuovo numero disponibile.",
             "excerpt": "È disponibile il nuovo numero della rivista con focus sulle migrazioni autunnali.",
             "body": "È uscito il nuovo numero della rivista del Gruppo Insubrico di Ornitologia, dedicato in gran parte alle migrazioni autunnali. All'interno trovi articoli sui principali flussi migratori osservati nella nostra area, approfondimenti sulle tecniche di inanellamento e i consueti resoconti delle attività sociali. La rivista è distribuita ai soci ed è consultabile presso la sede.",
-            "image": "/images/carousel/bird-3.jpg",
+            "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-10",
             "attachments": [
                 {
@@ -1601,7 +1575,7 @@
             "title": "Parco del Ticino. Uccelli acquatici svernanti.",
             "excerpt": "Domenica 2 febbraio escursione guidata alla scoperta degli uccelli acquatici svernanti.",
             "body": "Domenica 2 febbraio ti aspettiamo per un'escursione guidata lungo il Parco del Ticino, alla scoperta degli uccelli acquatici svernanti. Accompagnati dalle nostre guide, percorreremo i sentieri che costeggiano le zone umide più ricche di avifauna, con soste dedicate all'osservazione di anatidi, aironi e limicoli. L'uscita è adatta anche alle famiglie. Si raccomanda abbigliamento caldo e, se disponibile, un binocolo personale.",
-            "image": "/images/carousel/bird-1.webp",
+            "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-05",
             "attachments": [
                 {
@@ -1618,7 +1592,7 @@
             "title": "Parco Campo dei Fiori. Migrazione primaverile.",
             "excerpt": "A marzo un'uscita dedicata all'osservazione dei migratori di ritorno sul Campo dei Fiori.",
             "body": "In marzo torniamo sul Parco Campo dei Fiori per osservare i primi migratori di ritorno. Un'occasione per seguire il risveglio primaverile dell'avifauna di collina e di montagna, tra rapaci in migrazione e passeriformi nei boschi. L'escursione prevede un dislivello moderato ed è adatta a chi ha già una minima esperienza di camminata.",
-            "image": "/images/carousel/bird-1.webp",
+            "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-04",
             "attachments": []
         },
@@ -1629,7 +1603,7 @@
             "title": "Giornata mondiale degli uccelli migratori.",
             "excerpt": "Celebriamo insieme la giornata mondiale degli uccelli migratori con un evento aperto a tutti.",
             "body": "Anche quest'anno celebriamo la Giornata mondiale degli uccelli migratori con un evento aperto a tutti. Una mattinata di osservazione sul campo seguita da un incontro divulgativo sulle rotte migratorie e sulle minacce che gli uccelli affrontano lungo il loro viaggio. Partecipazione libera e gratuita.",
-            "image": "/images/carousel/bird-1.webp",
+            "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-03",
             "attachments": []
         },
@@ -1640,7 +1614,7 @@
             "title": "Campagna di inanellamento autunnale.",
             "excerpt": "I risultati della campagna di inanellamento condotta nella stazione ornitologica.",
             "body": "Si è conclusa la campagna di inanellamento autunnale condotta presso la nostra stazione ornitologica. Nel corso delle settimane di attività sono stati inanellati numerosi individui appartenenti a diverse specie, fornendo dati preziosi su fenologia e consistenza dei flussi migratori. Ringraziamo tutti i volontari che hanno reso possibile il lavoro.",
-            "image": "/images/carousel/bird-1.webp",
+            "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-02",
             "attachments": [
                 {
@@ -1662,7 +1636,7 @@
             "title": "Convegno annuale G.I.O. 2026.",
             "excerpt": "La giornata di studio annuale del Gruppo, con relatori nazionali e internazionali.",
             "body": "Torna il convegno annuale del Gruppo Insubrico di Ornitologia, giornata di studio con relatori nazionali e internazionali e sessioni dedicate alle ultime ricerche sul campo. Un momento di incontro e confronto per soci, ricercatori e appassionati. Il programma dettagliato e le modalità di partecipazione sono disponibili negli allegati.",
-            "image": "/images/carousel/bird-1.webp",
+            "image": "/images/carousel/pettirosso.webp",
             "date": "2025-01-01",
             "attachments": [
                 {

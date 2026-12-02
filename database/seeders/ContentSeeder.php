@@ -159,9 +159,11 @@ class ContentSeeder extends Seeder
                 'intro' => $p['intro'] ?? null,
                 'blocks' => array_map(fn ($b) => [
                     'text' => $b['text'] ?? null,
-                    'links' => array_values(array_filter(array_map(fn ($l) => ($l['kind'] ?? '') === 'external'
+                    'links' => array_values(array_filter(array_map(fn ($l) => (($l['kind'] ?? '') === 'external'
                         ? ['kind' => 'external', 'label' => $l['label'] ?? '', 'url' => $l['url'] ?? null]
-                        : ['kind' => $l['kind'] ?? 'pdf', 'label' => $l['label'] ?? '', 'file' => $l['url'] ?? null],
+                        : ['kind' => $l['kind'] ?? 'pdf', 'label' => $l['label'] ?? '', 'file' => $l['url'] ?? null])
+                        // interruttore «Mostra nella pagina del progetto» (sezioni in corso/terminati)
+                        + ['show_on_page' => (bool) ($l['show_on_page'] ?? false)],
                         $b['links'] ?? []), fn ($l) => ! empty($l['url'] ?? $l['file'] ?? null))),
                 ], $p['blocks'] ?? []),
                 'sort' => $sortBySection[$section->id] = ($sortBySection[$section->id] ?? 0) + 1,
